@@ -1,7 +1,7 @@
 # ThresholdLab — Free-Delivery Threshold Experimentation Platform (₹199 vs ₹149)
 
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B.svg)](https://thresholdproject-ehgpmjarkvdyqg2kznpzmu.streamlit.app)
 ![Tests](https://img.shields.io/badge/pytest-9%20passed-brightgreen.svg)
 
 > **Business Decision: DON'T SHIP**  
@@ -13,8 +13,8 @@
 
 ## Live Streamlit App
 
+- **Live Dashboard:** **[https://thresholdproject-ehgpmjarkvdyqg2kznpzmu.streamlit.app](https://thresholdproject-ehgpmjarkvdyqg2kznpzmu.streamlit.app)**
 - **Local Dashboard:** `http://localhost:8501` (after running `streamlit run app/streamlit_app.py`)
-- **Streamlit Community Cloud (after deployment):** [`https://thresholdlab.streamlit.app`](https://thresholdlab.streamlit.app) *(deploy `thresholdlab/app/streamlit_app.py` on [share.streamlit.io](https://share.streamlit.io) and update this URL if your app slug differs)*
 
 ---
 
